@@ -1,0 +1,33 @@
+.matn {
+   color: darkblue;
+}
+
+h1 {
+   color: magenta;
+   background-size: ;
+}
+
+#tekst {
+   color: blueviolet;
+   text-align: center;
+}
+
+p {
+   font-size: 40px;
+   font-weight: 400;
+   font-style:italic;
+   font-family: 'Dancing Script',;
+}
+
+h2 {
+   text-transform: lowercase;
+   text-decoration: underline;
+}
+
+/* font-size - matnni hajmini belgilash uchun kerak bo'ladi
+   font-weight - matnni qalinligini belgilash uchun kerak bo'ladi
+   font-style - matnni uslubini belgilash uchun kerak bo'ladi
+   font-family - matnni shriftini belgilash uchun kerak bo'ladi
+   text-align - matnni x o'qi bo'yicha tekislash uchun kerak bo'ladi
+   text-transform - matnni harflarini o'zgartirish uchun kerak bo'ladi
+   text-decoration - matnni bezash uchun kerak bo'ladi, tag chiziq yoki yuqori chiziq qo'shish uchun kerak bo'ladi
